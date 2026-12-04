@@ -1,0 +1,21 @@
+.page-footer {
+  padding: 100px 0;
+  color: #f4f4fd;
+  background-color: #2e2f42;
+}
+
+.footer-logo {
+  margin: 0 0 16px;
+  color: #f4f4fd;
+}
+
+.footer-logo-accent {
+  color: #4d5ae5;
+}
+
+.footer-description {
+  max-width: 264px;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
